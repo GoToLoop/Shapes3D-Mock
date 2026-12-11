@@ -1,6 +1,8 @@
 /// <reference path="./types/p5-global.d.ts" />
 
 declare global {
+  const _shapes3dReady: Promise<typeof import("./Shapes3D.mjs")>;
+
   const S3D: typeof import("./dist_js/shapes3d/S3D.mjs").default;
   const Shape3D: typeof import("./dist_js/shapes3d/Shape3D.mjs").default;
   const Picked: typeof import("./dist_js/shapes3d/utils/Picked.mjs").default;
@@ -10,6 +12,4 @@ declare global {
   type Picked = InstanceType<typeof Picked>;
 }
 
-export { default as S3D } from "./dist_js/shapes3d/S3D.mjs";
-export { default as Shape3D } from "./dist_js/shapes3d/Shape3D.mjs";
-export { default as Picked } from "./dist_js/shapes3d/utils/Picked.mjs";
+export * from "./Shapes3D.mjs"
