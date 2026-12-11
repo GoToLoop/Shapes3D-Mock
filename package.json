@@ -1,0 +1,14 @@
+{
+  "name": "shapes-3d",
+  "version": "0.0.1",
+  "description": "p5js typing",
+  "type": "commonjs",
+  "main": "Shapes3D.mjs",
+  "scripts": {
+    "test": "run"
+  },
+  "types": "Shapes3D.d.mts",
+  "devDependencies": {
+    "p5": "^2.4.0"
+  }
+}
