@@ -1,6 +1,6 @@
 {
   "name": "shapes3d-mock",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "p5js typing",
   "type": "commonjs",
   "types": "Shapes3D.d.mts",
@@ -9,6 +9,6 @@
     "test": "run"
   },
   "devDependencies": {
-    "p5": "^2.4.0"
+    "p5": "^2.4"
   }
 }
