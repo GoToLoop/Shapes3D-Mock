@@ -19,7 +19,7 @@ import type Shape3D from "../Shape3D.mjs";
 export default class Picked implements Comparable<Picked> {
 	/**
 	 * Create an instance of Picked that can be returned to the user
-	 * @param shape the picked shape
+	 * @param shape the picked shape (retained by this instance)
 	 * @param part the part picked (0,1,2,3,..,7 depending on number of shape
 	 * 						 parts)
 	 * @param partFlag the bit mask used to identify the picked part
@@ -53,10 +53,10 @@ export default class Picked implements Comparable<Picked> {
 export interface Comparable<T> { compareTo(other: T): number; }
 
 const shapeHashCodes = new WeakMap<Shape3D, number>;
-var nextShapeHash = 1;
+var shapeHashCount = 0;
 
 function getShapeHashCode(shape: Shape3D) {
   var hash = shapeHashCodes.get(shape);
-  if (hash == null) shapeHashCodes.set(shape, hash = nextShapeHash++);
+  if (hash == null) shapeHashCodes.set(shape, hash = ++shapeHashCount);
   return hash;
 }

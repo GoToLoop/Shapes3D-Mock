@@ -1,14 +1,15 @@
 import Shape3D from "./Shape3D.mjs";
 export default class S3D {
-    /** @hidden */ _uid;
-    /** @hidden */ _p;
+    /** @hidden @retain */ _uid;
+    /** @hidden @retain */ _p;
     /** @hidden */ _children = Array();
     /** @hidden */ static _announced = false;
     /**
-     * @param {string} name - a unique string identifier for this controller
+     * @param {string} name - a unique string identifier kept for this controller
      *
      * @param p - reference to the p5 `instance` and where its main canvas is
-     *            obtained via property `_renderer` (defaults to global instance)
+     *            obtained via property `_renderer` (defaults to global instance);
+     *            also the reference is kept by the S3D instance
      */
     constructor(name, p = p5.instance) {
         if (!p)

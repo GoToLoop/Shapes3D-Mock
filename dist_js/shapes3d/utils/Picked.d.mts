@@ -21,7 +21,7 @@ export default class Picked implements Comparable<Picked> {
     readonly partFlag: number;
     /**
      * Create an instance of Picked that can be returned to the user
-     * @param shape the picked shape
+     * @param shape the picked shape (retained by this instance)
      * @param part the part picked (0,1,2,3,..,7 depending on number of shape
      * 						 parts)
      * @param partFlag the bit mask used to identify the picked part
